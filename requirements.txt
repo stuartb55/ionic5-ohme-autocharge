@@ -4,7 +4,7 @@
 hyundai-kia-connect-api==4.50.0
 ohme==1.10.0
 aiohttp==3.14.5
-python-dotenv==1.2.4
+python-dotenv==1.2.5
 fastapi==0.168.5
 uvicorn[standard]==0.58.0
 psycopg[binary]==3.3.11
